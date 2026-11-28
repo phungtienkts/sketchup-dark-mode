@@ -32,7 +32,27 @@ Eliminate eye strain during long architectural modeling sessions. **VN DarkMode 
 3. Click **Install Extension...**, select the `.rbz` file, and click the toolbar icon to activate Dark Mode immediately.
 
 ---
+---
 
+## Frequently Asked Questions (FAQ)
+
+### How do I enable full dark mode in SketchUp (including toolbars and Default Tray)?
+SketchUp does not natively darken the entire workspace out of the box. **VN DarkMode Pro** provides a 1-click **Full Dark** controller that darkens both the **UI & Toolbars** (title bar, menus, toolbars, and trays) and the **3D Viewport Space** simultaneously.
+
+### Will using dark mode turn my saved `.skp` files black for clients or LayOut?
+No. Thanks to built-in **Auto-Save Protection**, pressing `Ctrl + S` automatically saves the original clean light background into your `.skp` file without interrupting your dark workspace. Your colleagues, clients, and LayOut viewports still see the standard bright presentation style.
+
+### Can I customize edge contrast for CAD linework?
+Yes. Under **3D Viewport Space**, you can switch instantly between three calibrated dark presets depending on your modeling stage:
+* **Charcoal:** Balanced soft dark background for everyday 3D modeling and textured interiors.
+* **Slate (Clear Edges):** Enhanced edge contrast for detailed geometry inspection.
+* **Midnight CAD:** Deep high-contrast backdrop tailored for imported AutoCAD plans and linework.
+
+### Does SketchUp remember my dark theme when I restart the app?
+Yes. Toggle **Auto-Startup & Save Protection** on, and VN DarkMode Pro will automatically restore your preferred dark workspace every time you launch SketchUp.
+
+### Does it support multiple languages or require a license key?
+The interface includes an instant **EN / VI** language switcher at the top right, runs with zero viewport lag, and requires **zero license key activation**.
 ## Support & Feature Requests
 
 Found an edge case or want to suggest a new dark color preset?
